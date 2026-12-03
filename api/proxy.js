@@ -1,6 +1,6 @@
 export const config = {
     runtime: "edge",
-    regions: ["bom1"], // Mumbai region - closest to Rajasthan
+    regions: ["bom1"],
     maxDuration: 25,
 };
 
